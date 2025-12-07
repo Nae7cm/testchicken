@@ -1,0 +1,458 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=M+PLUS+1p&family=Ranchers&display=swap');
+
+.ranchers-regular {
+  font-family: "Ranchers", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.indie-flower-regular {
+  font-family: "Indie Flower", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.m-plus-1p-regular {
+  font-family: "M PLUS 1p", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/*===============RESET===============*/
+* {
+   padding:0;
+   margin:0;
+   box-sizing:border-box ;
+}
+
+a {
+   display: block;
+   text-decoration: none;
+}
+
+ul {
+   list-style: none;
+}
+
+/*===============헤더===============*/
+
+
+
+/* 헤더-사이드 바 */
+ul {
+            list-style: none;
+
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            height: 80px;
+            background: rgb(0, 0, 0);
+            font-family: "M PLUS 1p", sans-serif;
+            z-index: 10;
+            padding:0 16px;
+        }
+
+        #navToggle{
+            display: none;
+        }
+
+        .hbg{
+            font-size: 40px;
+        }
+        .side-nav{
+            position: fixed;
+            top: 0;
+            left: 100%;
+            width: 25%;
+            height: 100vh;
+            background:skyblue ;
+            font-size: 32px;
+            padding: 50px;
+            transition: all .5s;
+        }
+
+        .side-nav li{
+            line-height: 100px;
+
+        }
+
+        .btn-close{
+            font-size: 40px;
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            cursor: pointer;
+        }
+
+        #navToggle:checked ~ .side-nav{
+            transform: translate(-100%);
+            
+        }
+
+        .content {
+            height: 200vh;
+            background: linear-gradient(pink, green);
+        }
+
+        header a {
+    color:#efeae6;
+}
+
+header a:hover{
+    text-decoration: underline;
+    color: #f5b11f;
+}
+
+/*===============컨테이너===============*/
+#container {
+    background:#f5b11f;
+    padding:0 80px;
+    
+}
+
+/* 비디오 */
+.video {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.video video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 텍스트 오버레이 */
+.video .hover-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    font-size: 64px;
+    font-weight: 600;
+    opacity: 0;
+    transition: opacity 1s;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* 호버 시 보여줌 */
+.video:hover .hover-text {
+    opacity: 1;
+}
+
+.text {
+    font-size: 12px;
+    font-family: "M PLUS 1p", sans-serif;
+    color: #000000;
+    margin: 48px auto;
+}
+
+/* 슬라이드 */
+.slide {
+   position: absolute;
+   width:500px;
+   height:500px;
+   margin:48px auto;
+   background: #f5b11f;
+}
+
+.contents{
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    color: #f5b11f;
+    left: 28.6%;
+    top: -170px;
+    font-family: "M PLUS 1p", sans-serif;
+}
+
+.intro1{
+    position: relative;
+    font-size: 32px;
+    color: #fff;
+    left: -30px;
+    font-family: "M PLUS 1p", sans-serif;
+}
+.intro2{
+    position: relative;
+    font-size: 32px;
+    color: #fff;
+    left: 100px;
+    font-family: "M PLUS 1p", sans-serif;
+}
+.intro3{
+    position: relative;
+    font-size: 32px;
+    color: #fff;
+    left: 230px;
+    font-family: "M PLUS 1p", sans-serif;
+}
+
+.back{
+    width: 100%;
+    height: 500px;
+    background: #000000;
+    margin: 96px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.orig{
+    background: #e7c7ab;
+    width: 300px;
+    height: 150px;
+    top: 0px;
+    left: -600px;
+    position: relative;
+    display: flex;
+    margin: 48px auto;
+    border-radius: 80px 80px 80px 80px ;
+}
+
+.origt{
+    position: relative;
+    font-size: 48px;
+    color: #000000;
+    left: 82px;
+    top: 40px;
+    font-family: "Indie Flower", cursive;
+}
+
+.his1{
+    position: sticky;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 24px;
+    color: #000000;
+    left: -65px;
+    top: 150px;
+    font-family: "M PLUS 1p", sans-serif;
+}
+.his2{
+    position: sticky;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 24px;
+    color: #000000;
+    left: -65px;
+    top: 150px;
+    font-family: "M PLUS 1p", sans-serif;
+}
+.his3{
+    position: sticky;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 24px;
+    color: #000000;
+    left: -65px;
+    top: 150px;
+    font-family: "M PLUS 1p", sans-serif;
+}
+
+
+
+.block{
+    background: #e7c7ab;
+    width: 100%;
+    height: 500px;
+    top: -50px;
+    position: relative;
+    display: flex;
+    margin: 64px auto;
+}
+
+.slide ul {
+   position:relative;
+}
+
+.slide li {
+   position:absolute;
+   top:0;
+   left:0;
+   width:100%;
+   opacity: 0;
+   animation:fade 15s infinite;
+}
+
+.slide li img {
+   width:100%;
+}
+
+@keyframes fade {
+   0% { opacity: 0; }
+   10% { opacity: 1; }
+   40% { opacity: 1; }
+   50% { opacity: 0; }
+   100% { opacity: 0; }
+}
+
+.slide ul li:nth-child(1) {
+   animation-delay: 0s;
+}
+
+.slide ul li:nth-child(2) {
+   animation-delay: 5s;
+}
+
+.slide ul li:nth-child(3) {
+   animation-delay: 10s;
+}
+
+/*photo.html*/
+
+.photo .photo-list {
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    height:600px;
+    gap: 32px;
+    padding-top:80px;}
+
+.photo-list img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+    
+
+.modal {
+    display: none;
+    position:absolute;
+    top:0;
+    left:0;
+    /*display:flex;*/
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    height:100%;
+    background:rgba(0, 0, 0, .8);
+    z-index:11;
+}
+.modal:target {
+    display:flex;
+}
+.modal-content {
+    position:relative;
+
+}
+
+.modal img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+.close-btn {
+    position:absolute;
+    top:-30px;
+    right:-30px;
+    color:#fff;
+    font-size:32px;
+}
+
+/* 프로필 */
+
+.profile {
+   display: grid;
+   grid-template-columns: repeat(6, 200px);
+   grid-template-rows: repeat(3, 200px);
+   grid-template-areas: 
+   'desc desc desc desc txt txt'
+   'img img img slide txt txt'
+   'img img img audio audio audio';
+}
+.Quiz{
+    position: relative;
+    font-size: 24px;
+    color: #000000;
+    font-family: "M PLUS 1p", sans-serif;
+    margin: 48px auto;
+}
+.desc-wrap{
+   grid-area:desc;
+   background: #ffa346;
+}
+.slide-wrap{
+   grid-area:slide;
+   background: #46ff7e;
+}
+.txt-profile{
+   grid-area:txt;
+   background: #ffe946;
+}
+.img-profile{
+   grid-area:img;
+   background: #ff4646;
+}
+.audio-wrap{
+   grid-area: audio;
+   background: #46c8ff;
+}
+.txt-profile:hover{
+    background: url('img/정답.png');
+}
+
+/*===============푸터===============*/
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #efeae6;
+    width:100%;
+    height:60px;
+    padding:0 16px;
+}
+
+footer p {
+    color: #000000;
+    font-size: 24px;
+}
+
+footer a {
+    width: 50px;
+    height: 50px;
+    color: #000000;
+    text-indent: -9999px;
+    overflow: hidden;
+}
+
+footer a:hover{
+    text-decoration: underline;
+    color: #f5b11f;
+}
+
+footer .sns {
+    display: flex;
+    gap: 24px;
+}
+
+
+footer .sns li:nth-child(1) a {
+background: url(img/insta\ icon.png) no-repeat;
+background-size: contain;
+}
+
+footer .sns li:nth-child(2) a {
+background: url(img/dm\ icon.png) no-repeat;
+background-size: contain;
+}
+
+
+
